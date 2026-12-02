@@ -1,8 +1,8 @@
 /* =====================================================================
    A Rotativa · configuração.
 
-   Datas: o envio de textos fecha na virada de sábado, 28/11, para
-   domingo (meia-noite, horário de Brasília). Depois disso as questões
+   Datas: reaberto em 01/12 para a segunda chamada; o envio de textos
+   fecha na virada de domingo, 06/12, para segunda (meia-noite, horário de Brasília). Depois disso as questões
    de escolha continuam abertas para treino até a prova; para fechar o
    jogo inteiro no prazo, troque fecharTudoNoPrazo para true.
 
@@ -19,10 +19,10 @@
    ===================================================================== */
 var CONFIG = {
   emailProfessor: "artur.araujo@puc-campinas.edu.br",
-  dataProva: "30/11",
-  fimEnvio: "2026-11-28T23:59:59-03:00",
-  fimTexto: "sábado, 28/11, às 23h59",
-  fimCurto: "sábado, 28/11, 23h59",
+  dataProva: "07/12",
+  fimEnvio: "2026-12-06T23:59:59-03:00",
+  fimTexto: "domingo, 06/12, às 23h59",
+  fimCurto: "domingo, 06/12, 23h59",
   fecharTudoNoPrazo: false,
   cadernosParaParecer: 6,
   /* Frase que explica a correção ao aluno (capa e "Minhas respostas"). */
