@@ -64,3 +64,5 @@ Caminho reserva: colar os casos no `noticias.js` e subir no GitHub. Os seis caso
 Ao trocar arquivos, suba o parâmetro `?v=` dos scripts no `index.html` para os navegadores não usarem cópia velha.
 
 Jogo feito com apoio de IA, sob supervisão do professor Artur Araujo.
+
+Autoria: Artur Vasconcellos Araujo, Jornalismo, PUC-Campinas. Lattes: http://lattes.cnpq.br/9595280289906682 · ORCID: https://orcid.org/0009-0000-2811-7380
